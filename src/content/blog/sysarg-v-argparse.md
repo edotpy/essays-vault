@@ -1,5 +1,6 @@
 # Raw Ingredients vs. The Recipe: `sys.argv` vs `argparse` in Python
 
+
 If `argparse` is the tool most people reach for to handle command-line input in Python, `sys.argv` is the thing sitting quietly underneath it, doing the actual work of catching what you typed. This post breaks down what `sys.argv` really is, how it differs from `argparse`, and when you might still want to use it directly.
 
 ## What `sys.argv` Actually Is
